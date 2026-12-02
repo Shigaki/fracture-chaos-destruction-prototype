@@ -1,0 +1,31 @@
+# --- Source-only public repo: never commit assets ---
+Content/
+*.uasset
+*.umap
+Plugins/AdvancedSessions*/
+
+# --- Unreal generated ---
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+**/Plugins/*/Binaries/
+**/Plugins/*/Intermediate/
+
+# --- IDE / tooling ---
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
+*.DotSettings.user
+*.VC.db
+*.opensdf
+*.sdf
+
+# --- Personal notes / AI tooling ---
+CLAUDE.md
+.claude/
+Docs/.obsidian/
