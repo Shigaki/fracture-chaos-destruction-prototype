@@ -84,7 +84,7 @@ Unreal Engine 5.7 · C++ · Chaos Destruction (Geometry Collections) · Gameplay
 
 ## Credits
 
-Characters and animations in the footage use third-party marketplace packs (an undead character pack and a mage animation pack). They're licensed to me and are **not** redistributed in this repository.
+Some animations, VFX and props in the footage are third-party assets from Fab, including the [Mage Animation Pack](https://fab.com/s/d4ce5045f7c4) by 9CG. They're licensed to me and are **not** redistributed in this repository.
 
 ---
 
