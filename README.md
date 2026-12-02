@@ -6,7 +6,9 @@ A top-down co-op melee prototype built in **Unreal Engine 5.7 and C++**. It was 
 
 > **Status: archived prototype.** I'm not developing it further. This repository has the **C++ source and config only**. `Content/` (maps, Blueprints, animations and third-party marketplace assets) is not included, so the project won't open in a playable state from this repo.
 
-<!-- Drag unstable_showcase_720p.mp4 here in the GitHub web editor; GitHub replaces it with a video link -->
+
+https://github.com/user-attachments/assets/4bca29d0-7ce4-4960-b839-0bb80019d459
+
 
 ---
 
